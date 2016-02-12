@@ -7,3 +7,6 @@ __9 Feb 2016__:
 
 __11 Feb 2016__:
 * Push code to test an IO class implemented as a double buffer
+
+__12 Feb 2016__:
+* Structured source folder and added scanner and parser files (not much implemented for now)
